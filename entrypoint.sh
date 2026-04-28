@@ -12,7 +12,7 @@ if [ "$QUIET_STARTUP" != "1" ]; then
     GPU_NAME=$(nvidia-smi --query-gpu=name --format=csv,noheader | head -n1)
 
     printf "GPU: %s\n" "$GPU_NAME"
-    printf "MODEL: RUBIN-2B (legacy) \n"
+    printf "MODEL: RUBIN-2B \n"
   fi
 
   printf "#####################\n\n"

@@ -1,4 +1,4 @@
-FROM nvidia/cuda:12.6.0-runtime-ubuntu22.04
+FROM nvidia/cuda:12.8.0-runtime-ubuntu22.04
 
 RUN apt-get update && apt-get install -y \
     python3\
@@ -17,7 +17,7 @@ WORKDIR /app
 
 RUN pip install notebook ipykernel 
 
-RUN pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu126
+RUN pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu128
 
 COPY requirements.txt .
 
